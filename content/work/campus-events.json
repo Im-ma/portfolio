@@ -6,9 +6,9 @@
   },
   "eyebrow": "CASE STUDY 04",
   "number": 4,
-  "status": "In progress",
-  "title": "Campus Events",
-  "summary": "See what is on tonight, RSVP in a tap, and run the door if you are the club.",
+  "status": "Complete",
+  "title": "Campus Pulse",
+  "summary": "A mobile-first campus events app, from finding the problem to a working prototype, built through my BVCC UX fellowship.",
   "cover": {
     "kind": "video",
     "mp4": "/videos/covers/campus-events.mp4",
@@ -22,24 +22,24 @@
   "meta": [
     {
       "label": "STATUS",
-      "tag": "In progress",
-      "value": "v2 designed and prototyped in Figma; v1 was a working web app"
+      "tag": "Complete",
+      "value": "Capstone submitted"
     },
     {
       "label": "ROLE",
-      "value": "Product design + engineering"
+      "value": "UX design"
     },
     {
       "label": "TIMELINE",
-      "value": "v1: September 2026. v2 redesign: Oct 3 to 9, 2026."
+      "value": "Fall 2026"
     },
     {
       "label": "TEAM",
-      "value": "Solo, independent student project."
+      "value": "Solo, with TA review in the BVCC UX track"
     },
     {
       "label": "TOOLS",
-      "value": "Figma for v2 (variables, components, prototyping). React and Vite for the v1 web app."
+      "value": "Figma, Figma Slides, Google Docs and Forms, and a coded web prototype"
     }
   ],
   "links": {
@@ -47,6 +47,10 @@
       {
         "label": "Figma file",
         "href": null
+      },
+      {
+        "label": "Live prototype",
+        "href": "https://campus-pulse-gold.vercel.app/"
       }
     ],
     "flows": []
@@ -60,33 +64,165 @@
         {
           "type": "paragraph",
           "variant": "body",
-          "text": "I love bringing people together, and on campus that should be easy. In practice events get lost in group chats, flyers, and word of mouth. If you are new, or just not in the right chat, you miss things."
+          "text": "I love bringing people together, and on campus that should be easy. In practice, events get lost in flyers, group chats, and emails. If you are new, or just not in the right chat, you miss things."
         },
         {
           "type": "paragraph",
           "variant": "body",
-          "text": "Clubs feel it from the other side. They plan something great and half the people who would love it never hear about it."
-        },
-        {
-          "type": "research",
-          "text": "I kept hearing about great events the day after they happened. Flyers on doors and posts in group chats were easy to miss, and the clubs doing the work deserved a bigger crowd. I wanted one place where any student could see what is on tonight and say yes in one tap."
+          "text": "Campus Pulse is my project to fix that: one place where any student can see what is on and say yes."
         },
         {
           "type": "paragraph",
           "variant": "body",
-          "text": "So I built Campus Events: see what is on tonight, RSVP in a tap, carry your ticket in your pocket. If you run a club, create an event, get it approved, and scan people in at the door. v1 was a working web app I built in September. Then I audited it and redesigned the whole thing, from Oct 3 to 9, as v2."
+          "text": "I worked on it as part of the Black Venture Capital Consortium (BVCC) Career Track, User Experience track, in Fall 2026. It is a fellowship with weekly live sessions. I submitted each assignment on Campground for TA review, and the program ended in a capstone UX case study."
+        }
+      ]
+    },
+    {
+      "id": "sessions",
+      "number": "02",
+      "title": "How I worked through it",
+      "blocks": [
+        {
+          "type": "decision",
+          "number": 1,
+          "eyebrow": "SESSION 2",
+          "title": "I picked the pain point.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "I chose the problem I wanted to solve: students missing campus events."
+            }
+          ]
+        },
+        {
+          "type": "decision",
+          "number": 2,
+          "eyebrow": "SESSION 3",
+          "title": "I wrote a problem statement.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "I turned the pain point into a clear statement of who has the problem and why it matters."
+            }
+          ]
+        },
+        {
+          "type": "decision",
+          "number": 3,
+          "eyebrow": "SESSION 4",
+          "title": "I planned the research.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "I wrote a research plan with four hypotheses, H1 to H4, and an interview and survey guide. The plan put the survey first."
+            }
+          ]
+        },
+        {
+          "type": "decision",
+          "number": 4,
+          "eyebrow": "SESSION 5",
+          "title": "I studied the competition.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "I compared direct and indirect competitors in a features table and ranked them: Instagram, group chats, the school calendar, email and Blackboard, CampusGroups, Google Calendar, Eventbrite, and flyers. Then I looked at the gap between them."
+            }
+          ]
+        },
+        {
+          "type": "decision",
+          "number": 5,
+          "eyebrow": "SESSION 6",
+          "title": "I chose the solution.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "I checked whether the research supported my problem statement. Then I used a How Might We question and Crazy 8 sketches to land on Campus Pulse, a mobile-first campus events app."
+            }
+          ]
+        },
+        {
+          "type": "decision",
+          "number": 6,
+          "eyebrow": "SESSION 7",
+          "title": "I brought in my Figma design.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "It covers the Discover feed, filters, event detail, a map, and saved events."
+            }
+          ]
+        },
+        {
+          "type": "decision",
+          "number": 7,
+          "eyebrow": "SESSION 8",
+          "title": "I built a working prototype.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "",
+              "parts": [
+                {
+                  "text": "I coded a working prototype of Campus Pulse, and you can "
+                },
+                {
+                  "text": "try the live prototype",
+                  "href": "https://campus-pulse-gold.vercel.app/"
+                },
+                {
+                  "text": ". It uses sample events, clearly labeled as demo data."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "decision",
+          "number": 8,
+          "eyebrow": "SESSION 9",
+          "title": "I made the capstone deck.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "I pulled the work into a 9-slide deck in Figma Slides."
+            }
+          ]
+        },
+        {
+          "type": "decision",
+          "number": 9,
+          "eyebrow": "FINAL CAPSTONE",
+          "title": "I ran a survey and submitted.",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "I launched a Campus Events survey to students, live on Nov 25, to gather real input. Then I submitted my final capstone UX case study."
+            }
+          ]
         }
       ]
     },
     {
       "id": "what-i-made",
-      "number": "02",
+      "number": "03",
       "title": "What I made",
       "blocks": [
         {
           "type": "paragraph",
           "variant": "lead",
-          "text": "v2 covers the whole life of an event, for the people going and the people running it."
+          "text": "Campus Pulse covers the whole life of an event, for the people going and the people running it."
         },
         {
           "type": "panel",
@@ -132,7 +268,7 @@
               ]
             }
           ],
-          "caption": "Redesigned Discover (\"What is on tonight?\"), and the event page RSVP states: free, going, full with a waitlist, and on the waitlist."
+          "caption": "Discover (\"What is on tonight?\"), and the event page RSVP states: free, going, full with a waitlist, and on the waitlist."
         },
         {
           "type": "paragraph",
@@ -142,175 +278,87 @@
         {
           "type": "paragraph",
           "variant": "small",
-          "text": "The names, numbers, and places in the screens (like \"Campus Radio 89.1,\" \"1,284 RSVPs this month,\" and \"Main Quad Stage\") are sample content, not real data. When I build it I will use real Livingstone places and orgs, like Varick Auditorium and the Blue Bears."
-        }
-      ]
-    },
-    {
-      "id": "decisions",
-      "number": "03",
-      "title": "Decisions",
-      "blocks": [
+          "text": "The names, numbers, and places in the screens (like \"Campus Radio 89.1,\" \"1,284 RSVPs this month,\" and \"Main Quad Stage\") are sample content, not real data."
+        },
         {
-          "type": "decision",
-          "number": 1,
-          "eyebrow": "DECISION 01",
-          "title": "I audited my own v1 before redesigning it",
-          "blocks": [
+          "type": "heading",
+          "level": 3,
+          "text": "Playful, but never at the cost of reading it"
+        },
+        {
+          "type": "paragraph",
+          "variant": "body",
+          "text": "I wanted the app to feel like a campus night out, loud and fun. But playful interfaces break the basics all the time: neon on neon, tiny labels, meaning carried by color alone."
+        },
+        {
+          "type": "paragraph",
+          "variant": "body",
+          "text": "So big color blocks carry the mood and the type stays calm. Every text pair is measured on a foundations sheet. Ink on lime is 13.91:1. White on pink came in at 3.04:1, so it is marked NOT USED. Characters only show up in emotional moments like onboarding, empty states, and errors, never in the middle of a task."
+        },
+        {
+          "type": "figure",
+          "caption": "The foundations sheet, with the contrast ratio for each color pair.",
+          "src": "/images/work/campus-events/06-foundations-contrast.webp",
+          "width": 1600,
+          "height": 1358,
+          "objectFit": "cover",
+          "objectPosition": "50% 18%",
+          "radius": 6,
+          "figmaSize": [
+            728,
+            520
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Design the awkward moments"
+        },
+        {
+          "type": "paragraph",
+          "variant": "body",
+          "text": "A feed of events is the easy part. The real experience is what happens when an event fills up, when the time changes, when it is cancelled, and what the organizer needs at the door."
+        },
+        {
+          "type": "paragraph",
+          "variant": "body",
+          "text": "The RSVP button always says what is true: \"Free, 184 spots left.\" \"You are in, ticket saved to You.\" \"Event full, 12 people on the waitlist.\" \"You are #4, we will notify you.\" A cancelled event says exactly what it means for you: \"Your RSVP was removed, nothing else to do.\" Organizers get a door scanner that says plainly when someone is checked in and when a ticket is invalid."
+        },
+        {
+          "type": "figureRow",
+          "figures": [
             {
-              "type": "paragraph",
-              "variant": "body",
-              "text": "v1 worked. It was a real web app with a warm editorial look. But working and ready are different things, so I went through it looking for what was wrong."
+              "src": "/images/work/campus-events/03-rsvp-states.webp",
+              "width": 1728,
+              "height": 922,
+              "objectFit": "cover",
+              "objectPosition": "center",
+              "radius": 12,
+              "figmaSize": [
+                730,
+                390
+              ],
+              "caption": "RSVP states"
             },
             {
-              "type": "panel",
-              "tone": "problem",
-              "label": "WHAT THE AUDIT FOUND",
-              "blocks": [
-                {
-                  "type": "list",
-                  "variant": "arrow",
-                  "items": [
-                    {
-                      "marker": "→",
-                      "text": "Much of the small text (dates, tags, venues, nav labels) was 8 to 10 px."
-                    },
-                    {
-                      "marker": "→",
-                      "text": "Two grey text colors failed contrast, at 3.48:1 and 2.68:1 on white."
-                    },
-                    {
-                      "marker": "→",
-                      "text": "The bookmark on list cards was 24 by 32, and map controls were under 44 px."
-                    },
-                    {
-                      "marker": "→",
-                      "text": "No components, no variables, no text styles, and more than 20 corner radii."
-                    },
-                    {
-                      "marker": "→",
-                      "text": "Two Profile screens, three date formats, and no event page, even though every card pointed to one."
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "variant": "body",
-              "text": "I could have patched each screen. Instead I rebuilt the foundation first: color tokens, 14 named text styles with nothing under 12 px, and 44 px minimum targets. Then I redesigned on top of it."
-            },
-            {
-              "type": "figure",
-              "caption": "Discover in v1 and in v2.",
-              "src": "/images/work/campus-events/02-v1-vs-v2-discover.webp",
-              "width": 876,
-              "height": 962,
+              "caption": "Organizer dashboard, approval, and door scanner",
+              "src": "/images/work/campus-events/04-organizer-flow.webp",
+              "width": 1302,
+              "height": 922,
               "objectFit": "cover",
               "objectPosition": "center",
               "radius": 6,
               "figmaSize": [
-                420,
-                461
+                356,
+                252
               ]
-            },
-            {
-              "type": "paragraph",
-              "variant": "body",
-              "text": "If I am going to build this, every inconsistency in the design becomes a bug in the code. Fixing it once at the system level beats fixing it screen by screen forever."
             }
           ]
         },
         {
-          "type": "decision",
-          "number": 2,
-          "eyebrow": "DECISION 02",
-          "title": "Playful, but never at the cost of reading it",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "variant": "body",
-              "text": "I wanted the app to feel like a campus night out, loud and fun. But playful interfaces break the basics all the time: neon on neon, tiny labels, meaning carried by color alone."
-            },
-            {
-              "type": "paragraph",
-              "variant": "body",
-              "text": "So big color blocks carry the mood and the type stays calm. Every text pair is measured on a foundations sheet. Ink on lime is 13.91:1. White on pink came in at 3.04:1, so it is marked NOT USED. Characters only show up in emotional moments like onboarding, empty states, and errors, never in the middle of a task."
-            },
-            {
-              "type": "figure",
-              "caption": "The foundations sheet, with the contrast ratio for each color pair.",
-              "src": "/images/work/campus-events/06-foundations-contrast.webp",
-              "width": 1600,
-              "height": 1358,
-              "objectFit": "cover",
-              "objectPosition": "50% 18%",
-              "radius": 6,
-              "figmaSize": [
-                728,
-                520
-              ]
-            },
-            {
-              "type": "paragraph",
-              "variant": "body",
-              "text": "Fun is the reason people open the app. Readability is the reason they can use it. Measuring contrast let me push the color without guessing."
-            }
-          ]
-        },
-        {
-          "type": "decision",
-          "number": 3,
-          "eyebrow": "DECISION 03",
-          "title": "Design the awkward moments",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "variant": "body",
-              "text": "A feed of events is the easy part. The real experience is what happens when an event fills up, when the time changes, when it is cancelled, and what the organizer needs at the door."
-            },
-            {
-              "type": "paragraph",
-              "variant": "body",
-              "text": "The RSVP button always says what is true: \"Free, 184 spots left.\" \"You are in, ticket saved to You.\" \"Event full, 12 people on the waitlist.\" \"You are #4, we will notify you.\" A cancelled event says exactly what it means for you: \"Your RSVP was removed, nothing else to do.\" Organizers get a door scanner that says plainly when someone is checked in and when a ticket is invalid."
-            },
-            {
-              "type": "figureRow",
-              "figures": [
-                {
-                  "src": "/images/work/campus-events/03-rsvp-states.webp",
-                  "width": 1728,
-                  "height": 922,
-                  "objectFit": "cover",
-                  "objectPosition": "center",
-                  "radius": 12,
-                  "figmaSize": [
-                    730,
-                    390
-                  ],
-                  "caption": "RSVP states"
-                },
-                {
-                  "caption": "Organizer dashboard, approval, and door scanner",
-                  "src": "/images/work/campus-events/04-organizer-flow.webp",
-                  "width": 1302,
-                  "height": 922,
-                  "objectFit": "cover",
-                  "objectPosition": "center",
-                  "radius": 6,
-                  "figmaSize": [
-                    356,
-                    252
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "variant": "body",
-              "text": "Trust is built in the awkward moments. If the app is honest when an event is full or cancelled, people will believe it when it says \"You are going.\""
-            }
-          ]
+          "type": "paragraph",
+          "variant": "body",
+          "text": "Trust is built in the awkward moments. If the app is honest when an event is full or cancelled, people will believe it when it says \"You are going.\""
         }
       ]
     },
@@ -323,45 +371,23 @@
           "type": "features",
           "items": [
             {
-              "title": "My first version taught me more after I audited it.",
-              "text": "Seeing 8 px text and failing contrast in my own work made those rules stick."
+              "title": "Research before design.",
+              "text": "Writing the problem statement, the research plan, and the interview and survey guide first gave every design choice a reason."
             },
             {
-              "title": "The organizer is a user too.",
-              "text": "v1 only thought about attendees. Designing the door scanner and the approval flow changed how I see the whole product."
+              "title": "Competitors show the gap.",
+              "text": "Laying out where students already find events, from Instagram to flyers, helped me see what Campus Pulse needed to do differently."
             },
             {
-              "title": "I lost something in the redesign.",
-              "text": "v1 was full of real Livingstone places. v2 uses generic sample content. Putting my campus back is the next thing I would fix."
+              "title": "Choose on purpose, then build it.",
+              "text": "A How Might We question and Crazy 8 sketches helped me pick a direction, and coding the prototype turned the design into something people can click through."
             }
           ]
         },
         {
           "type": "paragraph",
           "variant": "small",
-          "text": "There are no users yet, so no numbers. What it shows today is that I can take my own working first version, find what is wrong with it, and turn it into something complete enough to hand to engineering, which in this case is me."
-        },
-        {
-          "type": "label",
-          "text": "NEXT"
-        },
-        {
-          "type": "list",
-          "variant": "numbered",
-          "items": [
-            {
-              "marker": "01",
-              "text": "Bring real Livingstone venues, orgs, and the Blue Bears back into the sample content."
-            },
-            {
-              "marker": "02",
-              "text": "Build v2 in code, starting with Discover, event page, and RSVP."
-            },
-            {
-              "marker": "03",
-              "text": "Show it to five students and two club leaders and watch them RSVP and post an event."
-            }
-          ]
+          "text": "What this project shows is that I can take a problem through a full UX process, from research planning and competitive analysis to design, a working prototype, and a capstone."
         }
       ]
     }
@@ -376,31 +402,61 @@
     },
     {
       "number": "02",
-      "title": "What I made",
-      "anchor": "what-i-made",
-      "subs": []
-    },
-    {
-      "number": "03",
-      "title": "Decisions",
-      "anchor": "decisions",
+      "title": "How I worked through it",
+      "anchor": "sessions",
       "subs": [
         {
-          "number": "3.1",
-          "title": "I audited my own v1",
+          "number": "2.1",
+          "title": "Session 2",
           "anchor": "decision-1"
         },
         {
-          "number": "3.2",
-          "title": "Playful, but readable",
+          "number": "2.2",
+          "title": "Session 3",
           "anchor": "decision-2"
         },
         {
-          "number": "3.3",
-          "title": "Design the awkward moments",
+          "number": "2.3",
+          "title": "Session 4",
           "anchor": "decision-3"
+        },
+        {
+          "number": "2.4",
+          "title": "Session 5",
+          "anchor": "decision-4"
+        },
+        {
+          "number": "2.5",
+          "title": "Session 6",
+          "anchor": "decision-5"
+        },
+        {
+          "number": "2.6",
+          "title": "Session 7",
+          "anchor": "decision-6"
+        },
+        {
+          "number": "2.7",
+          "title": "Session 8",
+          "anchor": "decision-7"
+        },
+        {
+          "number": "2.8",
+          "title": "Session 9",
+          "anchor": "decision-8"
+        },
+        {
+          "number": "2.9",
+          "title": "Final capstone",
+          "anchor": "decision-9"
         }
       ]
+    },
+    {
+      "number": "03",
+      "title": "What I made",
+      "anchor": "what-i-made",
+      "subs": []
     },
     {
       "number": "04",
