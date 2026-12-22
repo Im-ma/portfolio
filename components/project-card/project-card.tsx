@@ -23,7 +23,7 @@ export function ProjectCard({ card }: { card: Card }) {
       <p className={styles.caption}>
         <span className="t-body-m-strong">
           {card.title}
-          {"check" in card && card.check ? <Check note={card.checkNote} /> : null}
+          {"check" in card && card.check ? <Check note={"checkNote" in card ? (card.checkNote as string) : undefined} /> : null}
         </span>
         <span className={styles.captionTag}>
           {" / "}

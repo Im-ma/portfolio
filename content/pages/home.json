@@ -115,12 +115,10 @@
           "field": "#ECE8FF"
         },
         "number": "04",
-        "status": "In progress",
-        "title": "Campus Events",
-        "tag": "Design + engineering, 2026",
-        "check": false,
-        "checkNote": "app name. Proposed short name: \"Linkup\" (or keep Campus Events)",
-        "summary": "See what is on tonight, RSVP in a tap, and run the door if you are the club.",
+        "status": "Complete",
+        "title": "Campus Pulse",
+        "tag": "UX design, BVCC fellowship",
+        "summary": "A mobile-first campus events app, from finding the problem to a working prototype, built through my BVCC UX fellowship.",
         "slug": "campus-events",
         "href": "/work/campus-events"
       },

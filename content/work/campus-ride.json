@@ -783,9 +783,9 @@
   ],
   "nextProject": {
     "label": "NEXT PROJECT",
-    "status": "In progress",
-    "title": "Campus Events",
-    "summary": "See what is on tonight, RSVP in a tap, and run the door if you are the club.",
+    "status": "Complete",
+    "title": "Campus Pulse",
+    "summary": "A mobile-first campus events app, from finding the problem to a working prototype, built through my BVCC UX fellowship.",
     "cta": "Read case study",
     "slug": "campus-events"
   },
