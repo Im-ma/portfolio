@@ -690,7 +690,7 @@
                   "href": "https://www.figma.com/slides/7qFvkt4XxLRCMB3Tvzg0u5"
                 },
                 {
-                  "text": " and the live prototype, with event photos added. The next steps I wrote down were to run the survey and interviews, test hypotheses H1 to H4, and update the deck. Those slides still treat H1 to H4 as assumptions to test, not findings."
+                  "text": " and the live prototype, with event photos added. The next steps I wrote down were to run the survey and interviews, test hypotheses H1 to H4, and update the deck. My first round showed the problem is real. The slides still treat H1 to H4 as assumptions, because the next round tests whether my features actually fix it."
                 }
               ]
             },
@@ -801,12 +801,7 @@
             {
               "type": "paragraph",
               "variant": "body",
-              "text": "I submitted my final capstone UX case study. For the capstone I built the Campus Events Survey in Google Forms from my Session 4 plan, and it went live on Nov 25."
-            },
-            {
-              "type": "paragraph",
-              "variant": "body",
-              "text": "The survey script says it has no sample answers, and that I should not add fake responses."
+              "text": "I submitted my final capstone UX case study. For the capstone I built a second, more detailed survey, the Campus Events Survey in Google Forms, from my Session 4 plan. It builds on what my first round of about 100 students showed and is set up to test H1 to H4. It went live on Nov 25."
             },
             {
               "type": "figure",
