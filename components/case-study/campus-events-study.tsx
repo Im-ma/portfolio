@@ -96,7 +96,10 @@ export function CampusEventsStudy({ work }: { work: Work }) {
   const next = workAfter(work.slug);
   const nextStatus = next && "status" in next ? next.status : "";
   const cover = work.cover;
-  const nav = work.toc.map((item) => ({ id: item.anchor, label: item.title }));
+  const nav = work.toc.flatMap((item) => [
+    { id: item.anchor, label: item.title },
+    ...(item.subs ?? []).map((sub) => ({ id: sub.anchor, label: sub.title, sub: true })),
+  ]);
 
   return (
     <>

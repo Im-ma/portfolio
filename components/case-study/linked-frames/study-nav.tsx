@@ -40,7 +40,7 @@ function useActiveSection(ids: string[]) {
   return active;
 }
 
-export function StudyNav({ items }: { items: { id: string; label: string }[] }) {
+export function StudyNav({ items }: { items: { id: string; label: string; sub?: boolean }[] }) {
   const active = useActiveSection(items.map((item) => item.id));
   return (
     <nav className={styles.nav} aria-label="Sections">
@@ -51,6 +51,7 @@ export function StudyNav({ items }: { items: { id: string; label: string }[] }) 
               className={styles.navLink}
               href={`#${item.id}`}
               data-active={item.id === active ? "true" : undefined}
+              data-sub={item.sub ? "true" : undefined}
               aria-current={item.id === active ? "location" : undefined}
             >
               {item.label}

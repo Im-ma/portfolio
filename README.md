@@ -110,6 +110,8 @@ Use these block types when you have (or are standing in) an asset. To replace a 
 - `trio`: `{ "type": "trio", "frames": [frame, frame, frame] }`.
 - `bento`: up to four frames in a collage. Set `"standin": true` on the block and on each frame until the real moodboard, palette, or type sheet exists.
 - `quote`: `{ "type": "quote", "label", "text", "detail" }`.
+- `note`: `{ "type": "note", "tone": "cobalt" | "green" | "pink", "caption"?, "text" }`. A short note card. Caption uses Caveat.
+- `gallery`: `{ "type": "gallery", "columns": 2 | 3 | 4, "frames": [frame, ...] }`. A wrapping image gallery. Stacks on a phone.
 - `panel`: `{ "type": "panel", "tone": "problem" | "solution" | "neutral", "label", "caption", "blocks": [...] }`. A tinted card around other blocks: yellow for the problem or an audit, blue for the solution or a flow clip.
 - `research`: `{ "type": "research", "text", "check", "checkNote" }`. A note card for a finding or a quote you already wrote.
 - `flow`: `{ "type": "flow", "steps": [{ "title", "text" }], "frame": frame }`. Steps and the frame are both optional. Put the sentences you already have in `steps` so the diagram does not invent new copy.

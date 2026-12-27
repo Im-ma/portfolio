@@ -117,6 +117,17 @@ export type Block =
   | { type: "bento"; frames: Media[]; standin?: boolean }
   | { type: "quote"; label?: string; text: string; detail?: string }
   | {
+      type: "note";
+      tone?: "cobalt" | "green" | "pink";
+      caption?: string;
+      text: string;
+    }
+  | {
+      type: "gallery";
+      columns?: 2 | 3 | 4;
+      frames: Media[];
+    }
+  | {
       type: "research";
       text: string;
       check?: boolean;

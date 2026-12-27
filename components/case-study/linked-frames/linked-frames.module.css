@@ -353,6 +353,11 @@
   text-decoration: none;
 }
 
+.navLink[data-sub="true"] {
+  padding-left: 12px;
+  font-size: 13px;
+}
+
 .navLink:hover,
 .navLink[data-active="true"] {
   color: var(--color-accent);
