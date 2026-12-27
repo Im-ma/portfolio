@@ -8,7 +8,7 @@
   "number": 4,
   "status": "Complete",
   "title": "Campus Pulse",
-  "summary": "A mobile-first campus events app, from finding the problem to a working prototype, built through my BVCC UX fellowship.",
+  "summary": "A mobile-first campus events app, from finding the problem to a working prototype, built through the BVCC Career Track Curriculum Program.",
   "cover": {
     "kind": "video",
     "mp4": "/videos/covers/campus-events.mp4",
@@ -35,7 +35,7 @@
     },
     {
       "label": "TEAM",
-      "value": "Solo, with TA review in the BVCC UX track"
+      "value": "Solo, with TA review in the BVCC Career Track"
     },
     {
       "label": "TOOLS",
@@ -46,7 +46,7 @@
     "items": [
       {
         "label": "Figma file",
-        "href": null
+        "href": "https://www.figma.com/design/de17EKFMdlcsHiY6Uarzhw/Campus-Events-App"
       },
       {
         "label": "Live prototype",
@@ -74,7 +74,12 @@
         {
           "type": "paragraph",
           "variant": "body",
-          "text": "I worked on it as part of the Black Venture Capital Consortium (BVCC) Career Track, User Experience track, in Fall 2026. It is a fellowship with weekly live sessions. I submitted each assignment on Campground for TA review, and the program ended in a capstone UX case study."
+          "text": "I worked on it in the Black Venture Capital Consortium (BVCC) Career Track Curriculum Program, UX Design and Research track, in Fall 2026. It is a curriculum program with live sessions every Tuesday evening. I submitted each assignment on Campground for TA review, and it ended in a capstone UX case study."
+        },
+        {
+          "type": "paragraph",
+          "variant": "body",
+          "text": "Before the project work started, I finished the program prerequisites and the intro session on user experience."
         }
       ]
     },
@@ -87,12 +92,36 @@
           "type": "decision",
           "number": 1,
           "eyebrow": "SESSION 2",
-          "title": "I picked the pain point.",
+          "title": "I picked a campus events problem I had already run into.",
           "blocks": [
+            {
+              "type": "label",
+              "text": "THE ASSIGNMENT"
+            },
             {
               "type": "paragraph",
               "variant": "body",
-              "text": "I chose the problem I wanted to solve: students missing campus events."
+              "text": "Create a list of problems or pain points that students, professors, or faculty may experience on a college campus. Which of these problems are you most interested in solving? Be prepared to share during the session. Also, create a Figma account and learn about FigJam before session 3."
+            },
+            {
+              "type": "label",
+              "text": "WHAT I SUBMITTED"
+            },
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "In Session 2 we listed problems students face on campus. I picked one I had run into myself as a freshman: finding out about campus events. You do not really get the information early, or it is out there but you do not know about it. I already had an idea of the fix: one place where all events are posted, with their locations."
+            },
+            {
+              "type": "note",
+              "tone": "cobalt",
+              "caption": "My Campground submission, quoted as I wrote it",
+              "text": "I am a freshman in college and one of the problems I have was facing was getting to know the events that are happening on campus. You don't really get the information early and also it could be available but you just don't know about it. So what I want to do is to build a software for it where all the events will be posted there and also the location of the event will be added. If a student wants to know what is happening on campus all he has to do is to open the app and check. This will helps students not to miss on important events and information."
+            },
+            {
+              "type": "paragraph",
+              "variant": "small",
+              "text": "There was no TA feedback on this submission."
             }
           ]
         },
@@ -100,12 +129,101 @@
           "type": "decision",
           "number": 2,
           "eyebrow": "SESSION 3",
-          "title": "I wrote a problem statement.",
+          "title": "I researched the problem and widened the statement.",
           "blocks": [
+            {
+              "type": "label",
+              "text": "THE ASSIGNMENT"
+            },
             {
               "type": "paragraph",
               "variant": "body",
-              "text": "I turned the pain point into a clear statement of who has the problem and why it matters."
+              "text": "Begin investigating the problem area that you selected. Identify and document at least 3 sources, summarize them, and write an updated problem statement in a copy of the homework document. Share the link with comment access."
+            },
+            {
+              "type": "label",
+              "text": "WHAT I SUBMITTED"
+            },
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "In Session 3 I researched the problem with at least three sources, and I did my own research too. I put a Google Form in the freshmen group chat and talked with my coursemates, other students around campus, and people at team meetups, about 100 students in total. The answers kept pointing to students hearing about events too late or not at all. I summarized studies on campus support services and belonging. My updated problem statement was based on that research and widened to campus resources, services, and events: first-year students are unfamiliar with where things are and how to find the information they need."
+            },
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "parts": [
+                {
+                  "text": "I submitted the Session 3 homework doc, "
+                },
+                {
+                  "text": "shared here",
+                  "href": "https://docs.google.com/document/d/1orI6-fkzEnFiCfk39kKPCo3B_uXpyVlgXvNshb_718Q"
+                },
+                {
+                  "text": ". The starting problem I wrote from the FigJam cluster was: \"Students is a freshman who needs easier access to resources because they dont know where anything is on campus.\""
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "Two of the three sources I summarized in the Session 3 homework table.",
+              "src": "/images/work/campus-events/s3-literature-table.webp",
+              "width": 842,
+              "height": 302,
+              "alt": "Session 3 literature review table with two campus support studies",
+              "radius": 6
+            },
+            {
+              "type": "figure",
+              "caption": "The third source, on belonging, from the same homework table.",
+              "src": "/images/work/campus-events/s3-literature-source3.webp",
+              "width": 842,
+              "height": 150,
+              "alt": "Third Session 3 source on college students' sense of belonging",
+              "radius": 6
+            },
+            {
+              "type": "note",
+              "tone": "cobalt",
+              "caption": "Updated problem statement from my Session 3 homework",
+              "text": "A first-year college student is a newcomer to campus who needs easier access to campus resources, services, and events because they are unfamiliar with where things are located and how to find the information they need."
+            },
+            {
+              "type": "figure",
+              "caption": "The updated problem statement as I wrote it in the homework doc.",
+              "src": "/images/work/campus-events/s3-problem-statement.webp",
+              "width": 834,
+              "height": 62,
+              "alt": "Updated Session 3 problem statement about campus resources, services, and events",
+              "radius": 6
+            },
+            {
+              "type": "figure",
+              "caption": "Campground task panel for Session 3, with my submission and TA Brianna Odom's review.",
+              "src": "/images/work/campus-events/s3-campground.webp",
+              "width": 614,
+              "height": 880,
+              "alt": "Campground Session 3 assignment panel showing the submission and TA feedback",
+              "radius": 6
+            },
+            {
+              "type": "callout",
+              "tone": "signal",
+              "kicker": "TA FEEDBACK, BRIANNA ODOM",
+              "text": "Great Job! feedback has been submitted! Please make sure you check out the feedback and review the notes in your document."
+            },
+            {
+              "type": "note",
+              "tone": "green",
+              "caption": "Notes Brianna left in the homework doc",
+              "text": "Curious about how many students were apart of this study and with the results, how it determined this outcome. Why do the students need more communication resources and what value does it bring?"
+            },
+            {
+              "type": "callout",
+              "tone": "accent",
+              "kicker": "WHAT I CHANGED",
+              "text": "Brianna asked how many students were part of the study and how the results led to my conclusion. I added that to the doc: about 100 students, reached through a Google Form in the freshmen group chat and in person, and I connected the answers directly to the problem, which was students finding out about events too late or not at all."
             }
           ]
         },
@@ -113,12 +231,106 @@
           "type": "decision",
           "number": 3,
           "eyebrow": "SESSION 4",
-          "title": "I planned the research.",
+          "title": "I planned the next round of research.",
           "blocks": [
+            {
+              "type": "label",
+              "text": "THE ASSIGNMENT"
+            },
             {
               "type": "paragraph",
               "variant": "body",
-              "text": "I wrote a research plan with four hypotheses, H1 to H4, and an interview and survey guide. The plan put the survey first."
+              "text": "Submit the link to your interview guide and research plan documents. You do not have to submit the research analysis document this week. Write a problem statement and persona, complete the research guide, decide which method fits best, conduct research throughout the program, keep track of responses, and update the persona."
+            },
+            {
+              "type": "label",
+              "text": "WHAT I SUBMITTED"
+            },
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "In Session 4 I planned the next round of research. I wrote five research questions and four hypotheses, H1 to H4, then an interview guide with 12 core questions and a short survey. I put the survey first because it is quick to share, and planned interviews after it to understand the why."
+            },
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "parts": [
+                {
+                  "text": "I submitted the "
+                },
+                {
+                  "text": "research plan",
+                  "href": "https://docs.google.com/document/d/1wp2oIDB6qMfjqIIecMUFFNGriP6rpMFBmhjJqvmVXoU"
+                },
+                {
+                  "text": " and the "
+                },
+                {
+                  "text": "interview and survey guide",
+                  "href": "https://docs.google.com/document/d/1OGovQ7WbJlHNECMrlw9ZgABCBcMwt8DSAfAkQY6eltU"
+                },
+                {
+                  "text": ". The product idea in the plan was a campus events discovery app where students see upcoming campus events in one place, with locations and times. The proto-persona was New-on-campus Nia, labeled as an assumption to be validated."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "A board built from my Session 4 research plan.",
+              "src": "/images/work/campus-events/s4-research-plan-board.webp",
+              "width": 1600,
+              "height": 1151,
+              "alt": "Session 4 research plan board with questions, hypotheses H1 to H4, survey first, and proto-persona Nia",
+              "radius": 6
+            },
+            {
+              "type": "gallery",
+              "columns": 2,
+              "frames": [
+                {
+                  "src": "/images/work/campus-events/s4-research-plan-1.webp",
+                  "width": 860,
+                  "height": 1042,
+                  "alt": "First page of my Session 4 research plan",
+                  "caption": "Research plan, background and questions",
+                  "radius": 6
+                },
+                {
+                  "src": "/images/work/campus-events/s4-interview-guide-2.webp",
+                  "width": 860,
+                  "height": 830,
+                  "alt": "Twelve core questions from my Session 4 interview guide",
+                  "caption": "Interview guide, 12 core questions",
+                  "radius": 6
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "Campground task panel for Session 4, with both document links and TA Brianna Odom's review.",
+              "src": "/images/work/campus-events/s4-campground.webp",
+              "width": 614,
+              "height": 990,
+              "alt": "Campground Session 4 assignment panel showing the submission and TA feedback",
+              "radius": 6
+            },
+            {
+              "type": "callout",
+              "tone": "signal",
+              "kicker": "TA FEEDBACK, BRIANNA ODOM",
+              "text": "Great Job! Feedback has been submitted! Try to get your research background shorten a little bit in your research guide, but overall great start!"
+            },
+            {
+              "type": "note",
+              "tone": "pink",
+              "caption": "Notes Brianna left in the docs",
+              "text": "Try to ask them \"why\" after this questions, this might bring more opportunity for you to learn more. I don't have a lot of feedback here, but good job layout this information for your interviews! I hope it goes well!"
+            },
+            {
+              "type": "callout",
+              "tone": "accent",
+              "kicker": "WHAT I CHANGED",
+              "text": "She asked me to shorten the research background. I cut it down to one paragraph on the problem and moved the detail into the sources, so the guide gets to the research questions and methods faster."
             }
           ]
         },
@@ -126,61 +338,103 @@
           "type": "decision",
           "number": 4,
           "eyebrow": "SESSION 5",
-          "title": "I studied the competition.",
+          "title": "I mapped where students already find events.",
           "blocks": [
+            {
+              "type": "label",
+              "text": "THE ASSIGNMENT"
+            },
             {
               "type": "paragraph",
               "variant": "body",
-              "text": "I compared direct and indirect competitors in a features table and ranked them: Instagram, group chats, the school calendar, email and Blackboard, CampusGroups, Google Calendar, Eventbrite, and flyers. Then I looked at the gap between them."
-            }
-          ]
-        },
-        {
-          "type": "decision",
-          "number": 5,
-          "eyebrow": "SESSION 6",
-          "title": "I chose the solution.",
-          "blocks": [
+              "text": "Create a competitive features table with direct and indirect competitors. Remember to list competitors from left to right, most competitive to least, and list features from top to bottom, most important to least. After the table, consider how your product can fill a market gap."
+            },
+            {
+              "type": "label",
+              "text": "WHAT I SUBMITTED"
+            },
             {
               "type": "paragraph",
               "variant": "body",
-              "text": "I checked whether the research supported my problem statement. Then I used a How Might We question and Crazy 8 sketches to land on Campus Pulse, a mobile-first campus events app."
-            }
-          ]
-        },
-        {
-          "type": "decision",
-          "number": 6,
-          "eyebrow": "SESSION 7",
-          "title": "I brought in my Figma design.",
-          "blocks": [
+              "text": "In Session 5 I mapped where students already find events, from the school calendar and CampusGroups to Instagram, group chats, and flyers, and rated each one on 10 features. The gap: nothing put every campus event, with its location, in one student-first place."
+            },
             {
               "type": "paragraph",
               "variant": "body",
-              "text": "It covers the Discover feed, filters, event detail, a map, and saved events."
-            }
-          ]
-        },
-        {
-          "type": "decision",
-          "number": 7,
-          "eyebrow": "SESSION 8",
-          "title": "I built a working prototype.",
-          "blocks": [
-            {
-              "type": "paragraph",
-              "variant": "body",
-              "text": "",
               "parts": [
                 {
-                  "text": "I coded a working prototype of Campus Pulse, and you can "
+                  "text": "I submitted the Session 5 tab of the "
                 },
                 {
-                  "text": "try the live prototype",
-                  "href": "https://campus-pulse-gold.vercel.app/"
+                  "text": "capstone guide",
+                  "href": "https://docs.google.com/document/d/1stywPQOomENjdvtd1hGeuGGaHDMxWCjSrqiPKV2c7Lw"
                 },
                 {
-                  "text": ". It uses sample events, clearly labeled as demo data."
+                  "text": ". Direct competitors were Presence / CampusGroups, the school website events calendar, and campus email blasts and Blackboard announcements. Indirect competitors were Instagram / Instagram Stories, GroupMe, WhatsApp and Discord, Google Calendar, Eventbrite, and paper flyers and bulletin boards."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "A clean redraw of my Session 5 table, with the same rows, columns, order, and ratings. The ratings are my own assessment, not user research findings.",
+              "src": "/images/work/campus-events/s5-comparison-table.webp",
+              "width": 1600,
+              "height": 1222,
+              "alt": "Competitive comparison table of campus event channels rated Yes, Partial, or No",
+              "radius": 6
+            },
+            {
+              "type": "note",
+              "tone": "cobalt",
+              "caption": "Market gap from my Session 5 write-up",
+              "text": "No existing option gives students one centralized, student-first place to discover everything happening on campus along with where it is."
+            },
+            {
+              "type": "figure",
+              "caption": "Campground task panel for Session 5, with my submission and TA Brianna Odom's review.",
+              "src": "/images/work/campus-events/s5-campground.webp",
+              "width": 614,
+              "height": 990,
+              "alt": "Campground Session 5 assignment panel showing the submission and TA feedback",
+              "radius": 6
+            },
+            {
+              "type": "callout",
+              "tone": "signal",
+              "kicker": "TA FEEDBACK, BRIANNA ODOM",
+              "text": "Excellent job! Feedback has been submitted! In your competitive analysis try to showcase how your product beats the odds against your direct and indirect competitors. Also would like to see if you can form a hypothesis regarding the features to know how they will be successful to the user."
+            },
+            {
+              "type": "note",
+              "tone": "green",
+              "caption": "Note Brianna left in the doc",
+              "text": "Make sure to add a section about your app and how it checks all of the boxes compared to the other platforms."
+            },
+            {
+              "type": "callout",
+              "tone": "accent",
+              "kicker": "WHAT I CHANGED",
+              "text": "She asked me to show how Campus Pulse beats the competition and to form feature hypotheses. In my capstone deck I added a Campus Pulse column to the comparison, 'How Campus Pulse wins', and tied each hypothesis, H1 to H4, to a design bet."
+            },
+            {
+              "type": "gallery",
+              "columns": 2,
+              "frames": [
+                {
+                  "src": "/images/work/campus-events/s9-slide-5.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Capstone slide titled How Campus Pulse wins, with a Campus Pulse column in the comparison",
+                  "caption": "How Campus Pulse wins",
+                  "radius": 6
+                },
+                {
+                  "src": "/images/work/campus-events/s9-slide-6.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Capstone slide tying hypotheses H1 to H4 to design bets",
+                  "caption": "Feature hypotheses and design bets",
+                  "radius": 6
                 }
               ]
             }
@@ -188,14 +442,340 @@
         },
         {
           "type": "decision",
-          "number": 8,
-          "eyebrow": "SESSION 9",
-          "title": "I made the capstone deck.",
+          "number": 5,
+          "eyebrow": "SESSION 6",
+          "title": "I narrowed the problem back to events and chose Campus Pulse.",
           "blocks": [
+            {
+              "type": "label",
+              "text": "THE ASSIGNMENT"
+            },
             {
               "type": "paragraph",
               "variant": "body",
-              "text": "I pulled the work into a 9-slide deck in Figma Slides."
+              "text": "Check whether the research supports the problem statement and revise it. Choose a solution with a How Might We question and Crazy 8s. Expand the solution as a storyboard or written explanation."
+            },
+            {
+              "type": "label",
+              "text": "WHAT I SUBMITTED"
+            },
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "In Session 6 I checked my problem statement and narrowed it back to campus events. Then I wrote a How Might We question and eight Crazy 8 ideas, and picked Campus Pulse, a mobile-first campus events app, because it combined the strongest ideas: one feed, a map, reminders, club posting, and filters."
+            },
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "I submitted the Session 6 tab of the capstone guide. I kept the Session 3 problem statement and narrowed it to campus events."
+            },
+            {
+              "type": "figure",
+              "caption": "Session 3 statement next to the Session 6 refined statement, with the How Might We question below. Both statements and the question are quoted from my write-ups.",
+              "src": "/images/work/campus-events/s6-problem-before-after.webp",
+              "width": 1600,
+              "height": 1012,
+              "alt": "Before and after problem statements from Session 3 and Session 6, plus the How Might We question",
+              "radius": 6
+            },
+            {
+              "type": "note",
+              "tone": "cobalt",
+              "caption": "Refined problem statement from Session 6",
+              "text": "A college student, especially a first-year student, is someone who wants to take part in campus life and needs to discover campus events early, with a clear time and location, in one place, because event information is scattered across social media, group chats, flyers, and email, so they often find out late or not at all."
+            },
+            {
+              "type": "figure",
+              "caption": "My eight Crazy 8 ideas, as I wrote them. Ideas 1 to 5 were combined into Campus Pulse. Idea 7 was listed as a key feature. Ideas 6 and 8 were not in the combined list.",
+              "src": "/images/work/campus-events/s6-crazy-8s-board.webp",
+              "width": 1600,
+              "height": 1091,
+              "alt": "Crazy 8 board with eight campus event ideas and the selected Campus Pulse solution",
+              "radius": 6
+            },
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "I then expanded the solution in writing: seven key features, and six text screen sketches covering the home feed, filters, event details, map, reminders, and club posting."
+            },
+            {
+              "type": "paragraph",
+              "variant": "small",
+              "text": "There was no TA feedback recorded on this submission."
+            }
+          ]
+        },
+        {
+          "type": "decision",
+          "number": 6,
+          "eyebrow": "SESSION 7",
+          "title": "I turned the Session 6 features into Figma screens.",
+          "blocks": [
+            {
+              "type": "label",
+              "text": "THE ASSIGNMENT"
+            },
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "Complete your wireframe using Figma. The live session was Intro to Figma and Figma Make."
+            },
+            {
+              "type": "label",
+              "text": "WHAT I SUBMITTED"
+            },
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "In Session 7 I turned my Session 6 sketches into wireframes and screens in Figma: the Discover feed, filters, event detail with time and place, the map, and Saved."
+            },
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "parts": [
+                {
+                  "text": "I submitted the Figma file "
+                },
+                {
+                  "text": "Campus Events App",
+                  "href": "https://www.figma.com/design/de17EKFMdlcsHiY6Uarzhw/Campus-Events-App"
+                },
+                {
+                  "text": ". Besides those five screens, the file also has onboarding, organizer flows, and states for when an event is full, changed, or cancelled."
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "Five screens exported from my Campus Events App Figma file. Each callout names the Session 6 key feature that the screen delivers.",
+              "src": "/images/work/campus-events/s7-screen-callouts.webp",
+              "width": 1700,
+              "height": 1288,
+              "alt": "Discover, filters, event detail, map, and saved screens with Session 6 feature callouts",
+              "radius": 6
+            },
+            {
+              "type": "paragraph",
+              "variant": "small",
+              "text": "There was no TA feedback recorded on this submission."
+            }
+          ]
+        },
+        {
+          "type": "decision",
+          "number": 7,
+          "eyebrow": "SESSION 8",
+          "title": "I coded the calculator exercise, then the prototype.",
+          "blocks": [
+            {
+              "type": "label",
+              "text": "THE ASSIGNMENT"
+            },
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "Finish the clock or calculator app, then build the solution. Use the session advice and the research findings in the prompt."
+            },
+            {
+              "type": "label",
+              "text": "WHAT I SUBMITTED"
+            },
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "In Session 8 I built the calculator exercise, then coded my Figma design into a working prototype with sample events."
+            },
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "parts": [
+                {
+                  "text": "I submitted the "
+                },
+                {
+                  "text": "live prototype",
+                  "href": "https://campus-pulse-gold.vercel.app/"
+                },
+                {
+                  "text": " and the "
+                },
+                {
+                  "text": "calculator exercise",
+                  "href": "https://campus-pulse-gold.vercel.app/calculator"
+                },
+                {
+                  "text": ". I built it from my Campus Events App Figma design: Discover, filters, event detail, map, and Saved. All listings are sample data."
+                }
+              ]
+            },
+            {
+              "type": "gallery",
+              "columns": 3,
+              "frames": [
+                {
+                  "src": "/images/work/campus-events/s8-calculator.webp",
+                  "width": 430,
+                  "height": 932,
+                  "alt": "Calculator exercise from Session 8",
+                  "caption": "Calculator exercise",
+                  "radius": 12
+                },
+                {
+                  "src": "/images/work/campus-events/s8-home-mobile.webp",
+                  "width": 430,
+                  "height": 932,
+                  "alt": "Campus Pulse prototype Discover screen on mobile",
+                  "caption": "Discover, sample events",
+                  "radius": 12
+                },
+                {
+                  "src": "/images/work/campus-events/s8-saved-mobile.webp",
+                  "width": 430,
+                  "height": 932,
+                  "alt": "Campus Pulse prototype Saved screen with an empty state",
+                  "caption": "Saved, empty state",
+                  "radius": 12
+                }
+              ]
+            },
+            {
+              "type": "figure",
+              "caption": "The same Discover screen on a wider layout. The listings are labeled as sample events for a class prototype.",
+              "src": "/images/work/campus-events/s8-home-desktop.webp",
+              "width": 1440,
+              "height": 900,
+              "alt": "Campus Pulse prototype Discover screen on desktop",
+              "radius": 6
+            },
+            {
+              "type": "paragraph",
+              "variant": "small",
+              "text": "There was no TA feedback recorded on this submission."
+            }
+          ]
+        },
+        {
+          "type": "decision",
+          "number": 8,
+          "eyebrow": "SESSION 9",
+          "title": "I started the capstone presentation.",
+          "blocks": [
+            {
+              "type": "label",
+              "text": "THE ASSIGNMENT"
+            },
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "Continue the prototype, and start the presentation or portfolio case study for the capstone. The live session covered design basics, including information architecture."
+            },
+            {
+              "type": "label",
+              "text": "WHAT I SUBMITTED"
+            },
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "In Session 9 I started my capstone presentation in Figma Slides and kept improving the prototype."
+            },
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "parts": [
+                {
+                  "text": "I submitted the "
+                },
+                {
+                  "text": "capstone presentation",
+                  "href": "https://www.figma.com/slides/7qFvkt4XxLRCMB3Tvzg0u5"
+                },
+                {
+                  "text": " and the live prototype, with event photos added. The next steps I wrote down were to run the survey and interviews, test hypotheses H1 to H4, and update the deck. My first round showed the problem is real. The slides still treat H1 to H4 as assumptions, because the next round tests whether my features actually fix it."
+                }
+              ]
+            },
+            {
+              "type": "gallery",
+              "columns": 3,
+              "frames": [
+                {
+                  "src": "/images/work/campus-events/s9-slide-1.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Campus Pulse capstone title slide",
+                  "caption": "Title",
+                  "radius": 6
+                },
+                {
+                  "src": "/images/work/campus-events/s9-slide-2.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Problem slide: event info is scattered",
+                  "caption": "The problem",
+                  "radius": 6
+                },
+                {
+                  "src": "/images/work/campus-events/s9-slide-3.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Who the project is for slide",
+                  "caption": "Who",
+                  "radius": 6
+                },
+                {
+                  "src": "/images/work/campus-events/s9-slide-4.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Research plan slide",
+                  "caption": "Research plan",
+                  "radius": 6
+                },
+                {
+                  "src": "/images/work/campus-events/s9-slide-5.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Competitive analysis slide",
+                  "caption": "Competitive",
+                  "radius": 6
+                },
+                {
+                  "src": "/images/work/campus-events/s9-slide-6.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Feature hypotheses H1 to H4, labeled as assumptions to test",
+                  "caption": "Hypotheses, not findings",
+                  "radius": 6
+                },
+                {
+                  "src": "/images/work/campus-events/s9-slide-7.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Design walkthrough slide",
+                  "caption": "Design walkthrough",
+                  "radius": 6
+                },
+                {
+                  "src": "/images/work/campus-events/s9-slide-8.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Prototype slide",
+                  "caption": "Prototype",
+                  "radius": 6
+                },
+                {
+                  "src": "/images/work/campus-events/s9-slide-9.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Next steps slide before the final capstone",
+                  "caption": "Next steps",
+                  "radius": 6
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "variant": "small",
+              "text": "There was no TA feedback recorded on this submission."
             }
           ]
         },
@@ -203,12 +783,39 @@
           "type": "decision",
           "number": 9,
           "eyebrow": "FINAL CAPSTONE",
-          "title": "I ran a survey and submitted.",
+          "title": "I submitted the capstone UX case study.",
           "blocks": [
+            {
+              "type": "label",
+              "text": "THE ASSIGNMENT"
+            },
             {
               "type": "paragraph",
               "variant": "body",
-              "text": "I launched a Campus Events survey to students, live on Nov 25, to gather real input. Then I submitted my final capstone UX case study."
+              "text": "Submit a UX design case study with a refined problem statement, the research process, a persona, competitive analysis, ideation, wireframes and prototypes, design decisions, and a testing plan."
+            },
+            {
+              "type": "label",
+              "text": "WHAT I SUBMITTED"
+            },
+            {
+              "type": "paragraph",
+              "variant": "body",
+              "text": "I submitted my final capstone UX case study. For the capstone I built a second, more detailed survey, the Campus Events Survey in Google Forms, from my Session 4 plan. It builds on what my first round of about 100 students showed and is set up to test H1 to H4. It went live on Nov 25."
+            },
+            {
+              "type": "figure",
+              "caption": "The Campus Events Survey in Google Forms, built from the Session 4 research plan.",
+              "src": "/images/work/campus-events/capstone-survey-top.webp",
+              "width": 900,
+              "height": 1400,
+              "alt": "Top of the Campus Events Survey Google Form",
+              "radius": 6
+            },
+            {
+              "type": "paragraph",
+              "variant": "small",
+              "text": "There was no TA feedback recorded on the capstone submission."
             }
           ]
         }
@@ -239,36 +846,6 @@
               "caption": "12 seconds. An attendee discovers an event, RSVPs, and gets a ticket, while the organizer checks them in at the door."
             }
           ]
-        },
-        {
-          "type": "figure",
-          "images": [
-            {
-              "src": "/images/work/campus-events/01-discover.webp",
-              "width": 402,
-              "height": 874,
-              "objectFit": "cover",
-              "objectPosition": "center",
-              "radius": 24,
-              "figmaSize": [
-                340,
-                739
-              ]
-            },
-            {
-              "src": "/images/work/campus-events/03-rsvp-states.webp",
-              "width": 1728,
-              "height": 922,
-              "objectFit": "cover",
-              "objectPosition": "center",
-              "radius": 12,
-              "figmaSize": [
-                730,
-                390
-              ]
-            }
-          ],
-          "caption": "Discover (\"What is on tonight?\"), and the event page RSVP states: free, going, full with a waitlist, and on the waitlist."
         },
         {
           "type": "paragraph",
@@ -372,7 +949,7 @@
           "items": [
             {
               "title": "Research before design.",
-              "text": "Writing the problem statement, the research plan, and the interview and survey guide first gave every design choice a reason."
+              "text": "Writing the problem statement, the research plan, and the interview and survey guide first gave every design choice a reason. The survey went live on Nov 25."
             },
             {
               "title": "Competitors show the gap.",
@@ -380,14 +957,14 @@
             },
             {
               "title": "Choose on purpose, then build it.",
-              "text": "A How Might We question and Crazy 8 sketches helped me pick a direction, and coding the prototype turned the design into something people can click through."
+              "text": "A How Might We question and Crazy 8 ideas helped me pick a direction, and coding the prototype turned the design into something people can click through."
             }
           ]
         },
         {
           "type": "paragraph",
           "variant": "small",
-          "text": "What this project shows is that I can take a problem through a full UX process, from research planning and competitive analysis to design, a working prototype, and a capstone."
+          "text": "What this project shows is that I can take a problem through a full UX process, from research planning and competitive analysis to design, a working prototype, and a submitted capstone."
         }
       ]
     }

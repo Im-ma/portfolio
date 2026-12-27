@@ -10,6 +10,8 @@ import {
   Contained,
   FlowFrame,
   FullBleed,
+  Gallery,
+  NoteCard,
   Pair,
   QuoteCard,
   ResearchCard,
@@ -203,6 +205,12 @@ function BlockView({
   if (block.type === "bento") return <Bento frames={block.frames} />;
   if (block.type === "quote") {
     return <QuoteCard label={block.label} text={block.text} detail={block.detail} />;
+  }
+  if (block.type === "note") {
+    return <NoteCard tone={block.tone} caption={block.caption} text={block.text} />;
+  }
+  if (block.type === "gallery") {
+    return <Gallery columns={block.columns} frames={block.frames} />;
   }
   if (block.type === "research") {
     return <ResearchCard text={block.text} check={block.check} checkNote={block.checkNote} />;

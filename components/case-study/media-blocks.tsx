@@ -148,6 +148,46 @@ export function QuoteCard({
   );
 }
 
+export function NoteCard({
+  tone = "cobalt",
+  caption,
+  text,
+}: {
+  tone?: "cobalt" | "green" | "pink";
+  caption?: string;
+  text: string;
+}) {
+  return (
+    <aside className={styles.note} data-tone={tone}>
+      <p className="t-body-m">{text}</p>
+      {caption ? <p className={`${styles.noteCaption} t-hand-caption`}>{caption}</p> : null}
+    </aside>
+  );
+}
+
+export function Gallery({
+  columns = 3,
+  frames,
+}: {
+  columns?: 2 | 3 | 4;
+  frames: Media[];
+}) {
+  const sizes =
+    columns === 2 ? half : columns === 4 ? "(max-width: 767px) calc(100vw - 48px), 240px" : third;
+  return (
+    <div className={styles.gallery} data-columns={columns}>
+      {frames.map((frame, index) => (
+        <figure key={`${frame.src}-${index}`} className={styles.galleryItem}>
+          <ZoomFigure media={frame} alt={altFor(frame, "")} sizes={sizes} />
+          {frame.caption ? (
+            <figcaption className={`${styles.caption} t-mono-small`}>{frame.caption}</figcaption>
+          ) : null}
+        </figure>
+      ))}
+    </div>
+  );
+}
+
 export function ResearchCard({
   text,
   check,

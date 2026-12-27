@@ -14,7 +14,7 @@ export type StudyMeta = {
   check?: boolean;
   checkNote?: string;
 };
-export type StudyNavItem = { id: string; label: string };
+export type StudyNavItem = { id: string; label: string; sub?: boolean };
 
 export function StudySection({
   id,

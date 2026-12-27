@@ -450,6 +450,7 @@
   gap: 20px;
   padding: 40px 0 0;
   border-top: 1px solid var(--color-hairline);
+  scroll-margin-top: 88px;
 }
 
 .decision:first-child {
