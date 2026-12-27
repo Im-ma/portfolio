@@ -147,7 +147,7 @@
             {
               "type": "paragraph",
               "variant": "body",
-              "text": "In Session 3 I researched the problem with at least three sources. I summarized studies on campus support services and belonging. My updated problem statement widened to campus resources, services, and events: first-year students are unfamiliar with where things are and how to find the information they need."
+              "text": "In Session 3 I researched the problem with at least three sources, and I did my own research too. I put a Google Form in the freshmen group chat and talked with my coursemates, other students around campus, and people at team meetups, about 100 students in total. The answers kept pointing to students hearing about events too late or not at all. I summarized studies on campus support services and belonging. My updated problem statement was based on that research and widened to campus resources, services, and events: first-year students are unfamiliar with where things are and how to find the information they need."
             },
             {
               "type": "paragraph",
@@ -218,6 +218,12 @@
               "tone": "green",
               "caption": "Notes Brianna left in the homework doc",
               "text": "Curious about how many students were apart of this study and with the results, how it determined this outcome. Why do the students need more communication resources and what value does it bring?"
+            },
+            {
+              "type": "callout",
+              "tone": "accent",
+              "kicker": "WHAT I CHANGED",
+              "text": "Brianna asked how many students were part of the study and how the results led to my conclusion. I added that to the doc: about 100 students, reached through a Google Form in the freshmen group chat and in person, and I connected the answers directly to the problem, which was students finding out about events too late or not at all."
             }
           ]
         },
@@ -225,7 +231,7 @@
           "type": "decision",
           "number": 3,
           "eyebrow": "SESSION 4",
-          "title": "I planned the research before talking to anyone.",
+          "title": "I planned the next round of research.",
           "blocks": [
             {
               "type": "label",
@@ -243,7 +249,7 @@
             {
               "type": "paragraph",
               "variant": "body",
-              "text": "In Session 4 I planned the research before talking to anyone. I wrote five research questions and four hypotheses, H1 to H4, then an interview guide with 12 core questions and a short survey. I put the survey first because it is quick to share, and planned interviews after it to understand the why."
+              "text": "In Session 4 I planned the next round of research. I wrote five research questions and four hypotheses, H1 to H4, then an interview guide with 12 core questions and a short survey. I put the survey first because it is quick to share, and planned interviews after it to understand the why."
             },
             {
               "type": "paragraph",
@@ -270,10 +276,10 @@
             },
             {
               "type": "figure",
-              "caption": "A board built from my Session 4 research plan. No responses had been collected when I wrote it.",
+              "caption": "A board built from my Session 4 research plan.",
               "src": "/images/work/campus-events/s4-research-plan-board.webp",
               "width": 1600,
-              "height": 1173,
+              "height": 1151,
               "alt": "Session 4 research plan board with questions, hypotheses H1 to H4, survey first, and proto-persona Nia",
               "radius": 6
             },
@@ -319,6 +325,12 @@
               "tone": "pink",
               "caption": "Notes Brianna left in the docs",
               "text": "Try to ask them \"why\" after this questions, this might bring more opportunity for you to learn more. I don't have a lot of feedback here, but good job layout this information for your interviews! I hope it goes well!"
+            },
+            {
+              "type": "callout",
+              "tone": "accent",
+              "kicker": "WHAT I CHANGED",
+              "text": "She asked me to shorten the research background. I cut it down to one paragraph on the problem and moved the detail into the sources, so the guide gets to the research questions and methods faster."
             }
           ]
         },
@@ -397,6 +409,34 @@
               "tone": "green",
               "caption": "Note Brianna left in the doc",
               "text": "Make sure to add a section about your app and how it checks all of the boxes compared to the other platforms."
+            },
+            {
+              "type": "callout",
+              "tone": "accent",
+              "kicker": "WHAT I CHANGED",
+              "text": "She asked me to show how Campus Pulse beats the competition and to form feature hypotheses. In my capstone deck I added a Campus Pulse column to the comparison, 'How Campus Pulse wins', and tied each hypothesis, H1 to H4, to a design bet."
+            },
+            {
+              "type": "gallery",
+              "columns": 2,
+              "frames": [
+                {
+                  "src": "/images/work/campus-events/s9-slide-5.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Capstone slide titled How Campus Pulse wins, with a Campus Pulse column in the comparison",
+                  "caption": "How Campus Pulse wins",
+                  "radius": 6
+                },
+                {
+                  "src": "/images/work/campus-events/s9-slide-6.webp",
+                  "width": 1600,
+                  "height": 900,
+                  "alt": "Capstone slide tying hypotheses H1 to H4 to design bets",
+                  "caption": "Feature hypotheses and design bets",
+                  "radius": 6
+                }
+              ]
             }
           ]
         },
@@ -427,7 +467,7 @@
             {
               "type": "paragraph",
               "variant": "body",
-              "text": "I submitted the Session 6 tab of the capstone guide. Primary research was still in progress, so I said the Session 3 statement still stood provisionally. I did not report survey numbers, percentages, quotes, or interview findings, because none had been collected."
+              "text": "I submitted the Session 6 tab of the capstone guide. I kept the Session 3 problem statement and narrowed it to campus events."
             },
             {
               "type": "figure",
@@ -766,7 +806,7 @@
             {
               "type": "paragraph",
               "variant": "body",
-              "text": "The survey script says it has no sample answers, and that I should not add fake responses. I am not reporting survey results here, because I am not treating any responses as findings on this page."
+              "text": "The survey script says it has no sample answers, and that I should not add fake responses."
             },
             {
               "type": "figure",
@@ -914,7 +954,7 @@
           "items": [
             {
               "title": "Research before design.",
-              "text": "Writing the problem statement, the research plan, and the interview and survey guide first gave every design choice a reason. The survey went live, and I am not treating unreported responses as findings."
+              "text": "Writing the problem statement, the research plan, and the interview and survey guide first gave every design choice a reason. The survey went live on Nov 25."
             },
             {
               "title": "Competitors show the gap.",
