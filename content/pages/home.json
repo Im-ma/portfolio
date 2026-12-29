@@ -232,33 +232,33 @@
     "items": [
       {
         "image": {
-          "src": "/off-the-clock/me-smile.jpg",
+          "src": "/off-the-clock/me-bible.jpg",
           "width": 1200,
           "height": 1600,
           "objectFit": "cover",
-          "objectPosition": "center 84%",
+          "objectPosition": "center 70%",
           "radius": 6,
           "standin": false,
-          "alt": "caught mid-smile"
+          "alt": "me and my Bible"
         },
-        "title": "caught mid-smile",
+        "title": "me and my Bible",
         "date": "Me",
         "check": false,
         "checkNote": "home off the clock photo"
       },
       {
         "image": {
-          "src": "/off-the-clock/design-desk.jpg",
-          "width": 1600,
-          "height": 1200,
+          "src": "/off-the-clock/design-campus-ride-screens.jpg",
+          "width": 1200,
+          "height": 1600,
           "objectFit": "cover",
           "objectPosition": "center",
           "radius": 6,
           "standin": false,
-          "alt": "at work"
+          "alt": "a set of Campus Ride screens"
         },
-        "title": "at work",
-        "date": "Desk",
+        "title": "a set of Campus Ride screens",
+        "date": "Work",
         "check": false,
         "checkNote": "home off the clock photo"
       },
