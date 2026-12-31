@@ -220,6 +220,8 @@ export type WorkSection = {
   number: string;
   title: string;
   blocks: Block[];
+  /** Keep the section in the file, but do not render it. */
+  hidden?: boolean;
 };
 
 export type TocItem = {
@@ -227,6 +229,8 @@ export type TocItem = {
   title: string;
   anchor: string;
   subs?: { number: string; title: string; anchor: string }[];
+  /** Keep the item in the file, but do not show it in the contents. */
+  hidden?: boolean;
 };
 
 export type WorkLink = {

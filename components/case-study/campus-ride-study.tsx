@@ -27,9 +27,11 @@ function SectionBody({ section, source }: { section: WorkSection; source: string
 }
 
 function CampusSections({ work }: { work: Work }) {
+  // Testing stays in the JSON with hidden set. Set it to false when the videos are ready.
+  const sections = work.sections.filter((section) => !section.hidden);
   return (
     <div className={styles.sections}>
-      {work.sections.map((section) => {
+      {sections.map((section) => {
         const filmIndex =
           section.id === "overview" || section.id === "solution"
             ? section.blocks.findIndex((block) => block.type === "film")
@@ -82,7 +84,9 @@ export function CampusRideStudy({ work }: { work: Work }) {
   const next = workAfter(work.slug);
   const nextStatus = next && "status" in next ? next.status : "";
   const cover = work.cover;
-  const nav = work.toc.map((item) => ({ id: item.anchor, label: item.title }));
+  const nav = work.toc
+    .filter((item) => !item.hidden)
+    .map((item) => ({ id: item.anchor, label: item.title }));
   return (
     <StudyTemplate
       title={work.title}
